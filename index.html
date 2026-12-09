@@ -11,10 +11,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"></script>
-    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"></script>
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
 
 </head>
@@ -29,6 +26,7 @@
                 <li><a href="#home" class="menu-btn">Home</a></li>
                 <li><a href="#about" class="menu-btn">About</a></li>
                 <li><a href="#skills" class="menu-btn">Skills</a></li>
+                <li><a href="#lesson-plans" class="menu-btn">Lesson Plans</a></li>
                 <li><a href="#contact" class="menu-btn">Contact</a></li>
             </ul>
             <div class="menu-btn">
@@ -77,29 +75,7 @@
                        </div>
                     </div>
                  </div>
-                 <script>
-                    $(".carousel").owlCarousel({
-                      margin: 20,
-                      loop: true,
-                      autoplay: true,
-                      autoplayTimeout: 2000,
-                      autoplayHoverPause: true,
-                      responsive: {
-                        0:{
-                          items:1,
-                          nav: false
-                        },
-                        600:{
-                          items:2,
-                          nav: false
-                        },
-                        1000:{
-                          items:3,
-                          nav: false
-                        }
-                      }
-                    });
-                 </script>
+                 
            
         </div>
     </section>
@@ -171,6 +147,51 @@
     
 
    <!-- contact section start -->
+    <!-- lesson plans section start -->
+    <section class="lesson-plans" id="lesson-plans">
+        <div class="max-width">
+            <h2 class="title">Lesson Plans</h2>
+            <p class="lesson-intro">Explore my Computer Science lesson plans and computational thinking resources, organised by year group.</p>
+            <div class="lesson-filters" role="group" aria-label="Filter lesson plans" hidden>
+                <button type="button" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" data-filter="year7" aria-pressed="false">Year 7</button>
+                <button type="button" data-filter="year8" aria-pressed="false">Year 8</button>
+                <button type="button" data-filter="year9" aria-pressed="false">Year 9</button>
+                <button type="button" data-filter="bebras" aria-pressed="false">Bebras</button>
+            </div>
+            <div class="lesson-grid">
+                <article class="lesson-card" data-category="year7">
+                    <i class="fas fa-code" aria-hidden="true"></i>
+                    <h3>Year 7</h3>
+                    <p>Python, binary and data representation.</p>
+                    <small>25 Word documents · ZIP</small>
+                    <a class="lesson-download" href="lesson-plans/year-7.zip" download><i class="fas fa-download" aria-hidden="true"></i> Download lesson plans</a>
+                </article>
+                <article class="lesson-card" data-category="year8">
+                    <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                    <h3>Year 8</h3>
+                    <p>Iteration, lists, string manipulation and sorting.</p>
+                    <small>29 Word documents · ZIP</small>
+                    <a class="lesson-download" href="lesson-plans/year-8.zip" download><i class="fas fa-download" aria-hidden="true"></i> Download lesson plans</a>
+                </article>
+                <article class="lesson-card" data-category="year9">
+                    <i class="fas fa-robot" aria-hidden="true"></i>
+                    <h3>Year 9</h3>
+                    <p>Artificial intelligence, decision trees and image manipulation.</p>
+                    <small>5 Word documents · ZIP</small>
+                    <a class="lesson-download" href="lesson-plans/year-9.zip" download><i class="fas fa-download" aria-hidden="true"></i> Download lesson plans</a>
+                </article>
+                <article class="lesson-card" data-category="bebras">
+                    <i class="fas fa-puzzle-piece" aria-hidden="true"></i>
+                    <h3>Bebras</h3>
+                    <p>Computational thinking and problem-solving lesson plans.</p>
+                    <small>6 Word documents · ZIP</small>
+                    <a class="lesson-download" href="lesson-plans/bebras.zip" download><i class="fas fa-download" aria-hidden="true"></i> Download lesson plans</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <section class="contact" id="contact">
         <div class="max-width">
             <h2 class="title">Contact me</h2>
