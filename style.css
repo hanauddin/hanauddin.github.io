@@ -1456,3 +1456,23 @@ textarea.contact-form-text{
 
 
 }
+
+/* Lesson plans section */
+#lesson-plans { font-family: 'Poppins', sans-serif; background: #fff8fc; scroll-margin-top: 75px; }
+#lesson-plans .title::after { content: "Teaching resources"; color: deeppink; background: #fff8fc; white-space: nowrap; }
+.lesson-intro { text-align: center; max-width: 720px; margin: 0 auto 28px; line-height: 1.7; }
+.lesson-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 30px; }
+.lesson-filters[hidden], .lesson-card[hidden] { display: none; }
+.lesson-filters button { font: inherit; cursor: pointer; border: 1px solid #b90065; color: #a9005c; background: white; padding: 8px 18px; border-radius: 24px; }
+.lesson-filters button[aria-pressed="true"], .lesson-filters button:hover { background: #b90065; color: white; }
+.lesson-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.lesson-card { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 32px 24px; background: white; border: 1px solid #f4d5e5; border-radius: 14px; box-shadow: 0 5px 20px rgba(90, 20, 60, .08); transition: transform .2s, box-shadow .2s; }
+.lesson-card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(90, 20, 60, .13); }
+.lesson-card > i { color: deeppink; font-size: 36px; margin-bottom: 16px; }
+.lesson-card h3 { font-size: 24px; margin-bottom: 10px; }
+.lesson-card p { line-height: 1.6; margin-bottom: 15px; }
+.lesson-card small { color: #555; margin-top: auto; }
+.lesson-card .lesson-download { display: inline-block; margin-top: 20px; padding: 12px 18px; border-radius: 7px; background: #b90065; color: white; font-weight: 500; }
+.lesson-download:hover { background: #90004e; }
+.lesson-download:focus-visible, .lesson-filters button:focus-visible { outline: 3px solid #70205e; outline-offset: 4px; }
+@media (max-width: 690px) { .lesson-grid { grid-template-columns: 1fr; } }
