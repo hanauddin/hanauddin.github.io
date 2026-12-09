@@ -1,4 +1,4 @@
-# hana uddin
+# Hana Uddin
 
 # 🌸 Welcome to My Little Corner of the Internet
 
